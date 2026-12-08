@@ -97,3 +97,20 @@ main select {
     color: #ea580c;
     font-weight: bold;
 }
+
+.agent-info {
+    background: white;
+    padding: 20px;
+    margin-top: 25px;
+    border-radius: 10px;
+    border-left: 5px solid #2563eb;
+}
+
+.parcel-card h3 {
+    color: #1d4ed8;
+}
+
+.parcel-card:hover {
+    transform: translateY(-3px);
+    transition: 0.2s;
+}
